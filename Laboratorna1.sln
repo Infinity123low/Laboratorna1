@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laboratorna1", "Laboratorna1\Laboratorna1.csproj", "{31980E11-571C-455C-88A6-0DF1C5725560}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransportManager.Tests", "TransportManager.Tests\TransportManager.Tests.csproj", "{4CD6CFF8-1F6A-4217-B656-562B08364F94}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31980E11-571C-455C-88A6-0DF1C5725560}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31980E11-571C-455C-88A6-0DF1C5725560}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31980E11-571C-455C-88A6-0DF1C5725560}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31980E11-571C-455C-88A6-0DF1C5725560}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4CD6CFF8-1F6A-4217-B656-562B08364F94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CD6CFF8-1F6A-4217-B656-562B08364F94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CD6CFF8-1F6A-4217-B656-562B08364F94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CD6CFF8-1F6A-4217-B656-562B08364F94}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B02A1A8D-8F05-4E64-BC70-8C5E1A03FE4B}
+	EndGlobalSection
+EndGlobal
